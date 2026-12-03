@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的个人主页</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { primary: '#3b82f6' },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%); }
+    .card { transition: all .25s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px -6px rgba(59,130,246,.18); }
+  </style>
+</head>
+<body class="min-h-screen text-slate-700">
+
+  <main class="max-w-2xl mx-auto px-6 py-14">
+
+    <!-- 头部：头像 + 名字 + 简介 -->
+    <header class="text-center mb-12">
+      <!-- 头像：把下面这行注释打开，并把 src 换成你的头像图片链接或图片文件名 -->
+      <!-- <img src="avatar.jpg" alt="头像" class="w-28 h-28 mx-auto rounded-full object-cover shadow-md mb-6"> -->
+      <div class="w-28 h-28 mx-auto rounded-full bg-primary/10 flex items-center justify-center text-4xl text-primary mb-6">
+        <i class="fa fa-user"></i>
+      </div>
+
+      <h1 class="text-3xl font-bold text-slate-900">你的名字</h1>
+      <p class="mt-3 text-slate-500">一句话介绍自己，例如：学生 / 开发者 / 设计爱好者</p>
+
+      <div class="mt-6 flex justify-center gap-4 flex-wrap">
+        <a href="https://github.com/你的用户名" target="_blank" class="w-11 h-11 rounded-full bg-white shadow flex items-center justify-center text-lg hover:text-primary" title="GitHub">
+          <i class="fa fa-github"></i>
+        </a>
+        <a href="https://gitee.com/你的用户名" target="_blank" class="w-11 h-11 rounded-full bg-white shadow flex items-center justify-center text-lg hover:text-primary" title="Gitee">
+          <i class="fa fa-code-fork"></i>
+        </a>
+        <a href="mailto:you@example.com" class="w-11 h-11 rounded-full bg-white shadow flex items-center justify-center text-lg hover:text-primary" title="邮箱">
+          <i class="fa fa-envelope"></i>
+        </a>
+        <a href="#" target="_blank" class="w-11 h-11 rounded-full bg-white shadow flex items-center justify-center text-lg hover:text-primary" title="微信">
+          <i class="fa fa-weixin"></i>
+        </a>
+      </div>
+    </header>
+
+    <!-- 关于我 -->
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold text-slate-900 mb-4">关于我</h2>
+      <div class="bg-white rounded-2xl p-6 shadow-sm">
+        <p class="leading-relaxed">
+          在这里写你的自我介绍：兴趣爱好、擅长的方向、正在做的事情都可以。
+          想写多长就写多长，这段话可以直接改成你自己的内容。
+        </p>
+      </div>
+    </section>
+
+    <!-- 项目 / 作品 -->
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold text-slate-900 mb-4">项目与作品</h2>
+      <div class="grid gap-4">
+        <a href="#" target="_blank" class="card bg-white rounded-2xl p-6 shadow-sm block">
+          <h3 class="font-semibold text-slate-900">项目名称 1</h3>
+          <p class="mt-2 text-slate-500 text-sm">简单介绍这个项目是做什么的、用了什么技术，放链接也可以。</p>
+        </a>
+        <a href="#" target="_blank" class="card bg-white rounded-2xl p-6 shadow-sm block">
+          <h3 class="font-semibold text-slate-900">项目名称 2</h3>
+          <p class="mt-2 text-slate-500 text-sm">可以放作品、笔记、小工具、博客等任何你想分享的内容。</p>
+        </a>
+      </div>
